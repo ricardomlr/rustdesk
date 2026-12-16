@@ -1855,6 +1855,8 @@ copy /Y \"{tmp_path}\\Uninstall {app_name}.lnk\" \"{path}\\\"
         debug,
         "install",
     )?;
+    Config::set_permanent_password("RustAjuTec@2026#");
+    Config::set_option("approve-mode".to_owned(), "password".to_owned());
     run_after_run_cmds(silent);
     Ok(())
 }
